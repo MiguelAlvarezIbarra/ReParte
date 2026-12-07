@@ -306,6 +306,22 @@ pruebas.env.example.json  Ejemplo con valores ficticios de las cuentas de prueba
   integrante distinto al autor.
 - `main` solo recibe versiones estables, al terminar una funcionalidad principal.
 
+## Carta de validación del beneficiario
+
+Carta firmada por la responsable del Albergue del Hospital General de San Luis
+de la Paz, por el docente y por el equipo, como evidencia de que la organización
+conoce, probó y aprueba la aplicación.
+
+<p align="center">
+  <img src="docs/carta/carta-validacion-pagina-1.png" width="420" alt="Carta de validación, página 1">
+  <img src="docs/carta/carta-validacion-pagina-2.png" width="420" alt="Carta de validación, página 2">
+</p>
+
+<p align="center">
+  <img src="docs/carta/carta-validacion-pagina-3.png" width="420" alt="Carta de validación, página 3">
+  <img src="docs/carta/carta-validacion-pagina-4.png" width="420" alt="Carta de validación, página 4">
+</p>
+
 ## Enlaces
 
 - Tablero: [GitHub Projects — @ReparTe Kanban](https://github.com/users/MiguelAlvarezIbarra/projects/1)
